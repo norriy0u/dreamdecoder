@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Dream Card - Dream Decoder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-lab center-flex">
+
+  <!-- Hidden canvas for rendering the final image -->
+  <canvas id="exportCanvas" width="800" height="600" style="display:none;"></canvas>
+
+  <main class="card-viewer">
+    <div class="result-img-container">
+      <img id="resultImg" src="" alt="Dream Card" class="export-preview">
+    </div>
+
+    <div class="card-actions mt-2">
+      <button id="btnDownload" class="btn btn-primary">Download Card ⬇️</button>
+      <button class="btn btn-secondary" onclick="window.location.href='index.html'">Decode Another Dream</button>
+    </div>
+  </main>
+
+  <script src="card.js"></script>
+</body>
+</html>

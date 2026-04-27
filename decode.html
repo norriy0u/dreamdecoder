@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analysis - Dream Decoder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-lab">
+
+  <button class="btn-icon audio-toggle" id="audioToggle" title="Mute Audio">🌙</button>
+
+  <!-- Loading State -->
+  <div id="loadingOverlay" class="loading-overlay active">
+    <div class="orrery">
+      <div class="ring r1"></div>
+      <div class="ring r2"></div>
+      <div class="ring r3"></div>
+      <div class="core"></div>
+    </div>
+    <p class="typewriter-text" id="loadingText">Reading the symbols of your subconscious...</p>
+  </div>
+
+  <main class="split-layout">
+    
+    <!-- Left: Dreamscape Shader -->
+    <div class="panel-left">
+      <canvas id="glCanvas" class="shader-panel"></canvas>
+      <div class="shader-label">YOUR DREAMSCAPE VISUALIZATION</div>
+    </div>
+
+    <!-- Right: Analysis -->
+    <div class="panel-right">
+      <div class="analysis-content" id="analysisContent" style="display:none;">
+        
+        <div class="header-group reveal-item">
+          <div class="archetype-badge" id="resArchetype">THE SHADOW</div>
+          <h1 class="dream-title" id="resTitle">The Endless Staircase</h1>
+        </div>
+
+        <div class="shadow-box reveal-item">
+          <h3>The Shadow Speaks:</h3>
+          <p id="resShadow">"You are running from a truth that you already know."</p>
+        </div>
+
+        <div class="symbols-grid reveal-item">
+          <!-- Rendered via JS -->
+          <div id="symbolsContainer"></div>
+        </div>
+
+        <div class="lucid-box reveal-item">
+          <h3>Lucid Control Tip:</h3>
+          <code id="resLucid">Look at your hands. If they blur, you are dreaming.</code>
+        </div>
+
+        <div class="playlist-section reveal-item">
+          <h3>Dream Playlist</h3>
+          <div class="playlist-cards" id="playlistContainer"></div>
+        </div>
+
+        <button id="btnCreateCard" class="btn btn-primary full-width reveal-item mt-2">Create Dream Card →</button>
+      </div>
+    </div>
+
+  </main>
+
+  <div id="pageTransition" class="page-transition"></div>
+
+  <script src="shared.js"></script>
+  <script src="decode.js"></script>
+</body>
+</html>

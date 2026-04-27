@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dream Decoder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- WebGL Background -->
+  <canvas id="glCanvas" class="bg-canvas"></canvas>
+
+  <button class="btn-icon audio-toggle" id="audioToggle" title="Mute Audio">🌙</button>
+
+  <main class="center-wrapper">
+    <div class="glass-card entry-card">
+      <div class="eye-container">
+        <svg viewBox="0 0 100 100" class="anim-eye" id="svgEye">
+          <path d="M 10 50 Q 50 10 90 50 Q 50 90 10 50" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="2"/>
+          <circle cx="50" cy="50" r="15" fill="rgba(255,255,255,0.9)" class="iris"/>
+        </svg>
+      </div>
+      
+      <h1 class="title">DREAM DECODER</h1>
+      <p class="subtitle">Your subconscious is talking. Let's listen.</p>
+
+      <div class="input-group">
+        <textarea id="dreamInput" placeholder="Type your dream..."></textarea>
+        <button id="btnMic" class="btn btn-mic">🎤 Speak Your Dream</button>
+      </div>
+
+      <div class="mood-selector">
+        <p>How did it feel?</p>
+        <div class="mood-pills">
+          <button class="mood-pill active" data-mood="Magical">💫 Magical</button>
+          <button class="mood-pill" data-mood="Peaceful">😌 Peaceful</button>
+          <button class="mood-pill" data-mood="Strange">😕 Strange</button>
+          <button class="mood-pill" data-mood="Confusing">🌀 Confusing</button>
+          <button class="mood-pill" data-mood="Terrifying">😨 Terrifying</button>
+        </div>
+      </div>
+
+      <button id="btnDecode" class="btn btn-primary full-width">DECODE MY DREAM →</button>
+    </div>
+  </main>
+
+  <div id="pageTransition" class="page-transition"></div>
+
+  <script src="shared.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
